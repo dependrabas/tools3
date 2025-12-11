@@ -1,0 +1,15 @@
+{
+  "name": "binance-clone",
+  "version": "1.0.0",
+  "description": "A comprehensive Binance clone cryptocurrency exchange platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend & npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "test": "npm run test --workspace=frontend && npm run test --workspace=backend"
+  }
+}
